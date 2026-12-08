@@ -1,0 +1,13 @@
+*.kicad_prl
+*.kicad_sch-bak
+*.lck
+*.bak
+*-backups/
+fp-info-cache
+build/
+sdkconfig
+sdkconfig.old
+.metadata/
+.settings/
+docs/
+*.rtf
